@@ -1,0 +1,35 @@
+{
+  "name": "reunion-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "author": "waskel_ji (https://github.com/rahulwaskale99)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "format": "prettier --write src tests *.ts index.html package.json tsconfig.json"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "@mediapipe/tasks-vision": "^0.10.34",
+    "idb-keyval": "^6.3.0",
+    "lucide-react": "^1.94.0",
+    "peerjs": "^1.5.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "prettier": "^3.10.3",
+    "typescript": "5.9",
+    "vite": "^7.3.8"
+  }
+}
