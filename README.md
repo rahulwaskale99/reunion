@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/rahulwaskale99"><img src="https://raw.githubusercontent.com/rahulwaskale99/rahulwaskale99/main/gallery/signature.svg" width="145" alt="waskel_ji"></a><br><sub>reunion &nbsp; · &nbsp; <a href="https://rahulwaskale99.github.io/stressframe/?guide=reunion">Quick start &amp; optional AI help</a></sub></p>
+
 <div align="center">
   <img src="./public/mark.svg" alt="" width="58">
   <h1>Reunion</h1>
